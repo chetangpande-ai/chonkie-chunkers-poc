@@ -1,0 +1,16 @@
+chonkie
+jupyter
+notebook
+python-dotenv
+matplotlib
+seaborn
+pandas
+tokenizers
+google-generativeai
+google-genai
+numpy
+
+# Advanced tutorial dependencies
+chromadb
+pinecone-client
+datasets
